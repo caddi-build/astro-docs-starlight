@@ -1,0 +1,10 @@
+{
+  "slug": "astro-docs-starlight",
+  "name": "Astro Docs (Starlight)",
+  "description": "Docs site powered by Astro Starlight — sidebars, search, MDX.",
+  "framework": "astro",
+  "tags": ["astro", "docs", "starlight"],
+  "features": ["starlight", "sidebar-nav", "search", "mdx", "pinpoints"],
+  "previewUrl": "https://placeholder.caddi.build/templates/astro-docs-starlight.png",
+  "githubRepo": "caddi-build/astro-docs-starlight"
+}
